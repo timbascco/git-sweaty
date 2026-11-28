@@ -1061,6 +1061,15 @@
       "type": "Ride",
       "url": "https://www.strava.com/activities/21114153141",
       "year": 2026
+    },
+    {
+      "date": "2026-11-28",
+      "hour": 18,
+      "name": "#75 Zwift - Tempus Fugit in Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21157330794",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -2059,6 +2068,15 @@
           "distance": 18677.8,
           "elevation_gain": 1029.0,
           "moving_time": 7343.0
+        },
+        "2026-11-28": {
+          "activity_ids": [
+            "21157330794"
+          ],
+          "count": 1,
+          "distance": 30734.8,
+          "elevation_gain": 47.0,
+          "moving_time": 3630.0
         }
       },
       "WeightTraining": {
@@ -2083,7 +2101,7 @@
       }
     }
   },
-  "generated_at": "2026-11-27T23:04:09.521064+00:00",
+  "generated_at": "2026-11-28T21:57:12.645023+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/177445701",
   "repo": "timbascco/git-sweaty",
