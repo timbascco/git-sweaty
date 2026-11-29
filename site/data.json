@@ -1070,6 +1070,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21157330794",
       "year": 2026
+    },
+    {
+      "date": "2026-11-29",
+      "hour": 20,
+      "name": "#76 Zwift - Pacer Group Ride with Cruz",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21170383842",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -2077,6 +2086,15 @@
           "distance": 30734.8,
           "elevation_gain": 47.0,
           "moving_time": 3630.0
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            "21170383842"
+          ],
+          "count": 1,
+          "distance": 30469.8,
+          "elevation_gain": 121.0,
+          "moving_time": 4239.0
         }
       },
       "WeightTraining": {
@@ -2101,7 +2119,7 @@
       }
     }
   },
-  "generated_at": "2026-11-28T21:57:12.645023+00:00",
+  "generated_at": "2026-11-29T21:58:37.475957+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/177445701",
   "repo": "timbascco/git-sweaty",

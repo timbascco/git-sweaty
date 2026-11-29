@@ -1545,5 +1545,18 @@
     "start_date_local": "2026-11-28T18:29:40Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 30469.8,
+    "elevation_gain": 121.0,
+    "id": "21170383842",
+    "moving_time": 4239.0,
+    "name": "#76 Zwift - Pacer Group Ride with Cruz",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-11-29T20:05:45Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
