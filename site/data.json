@@ -1079,6 +1079,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21170383842",
       "year": 2026
+    },
+    {
+      "date": "2027-01-01",
+      "hour": 20,
+      "name": "#1 Zwift - Tempus Fugit in Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21548872490",
+      "year": 2027
     }
   ],
   "aggregates": {
@@ -2117,9 +2126,22 @@
           "moving_time": 4968.0
         }
       }
+    },
+    "2027": {
+      "VirtualRide": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21548872490"
+          ],
+          "count": 1,
+          "distance": 28829.6,
+          "elevation_gain": 46.0,
+          "moving_time": 3641.0
+        }
+      }
     }
   },
-  "generated_at": "2026-12-31T21:07:56.477621+00:00",
+  "generated_at": "2027-01-01T21:31:17.496249+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/177445701",
   "repo": "timbascco/git-sweaty",
@@ -2161,6 +2183,7 @@
   "week_start": "monday",
   "years": [
     2025,
-    2026
+    2026,
+    2027
   ]
 }
